@@ -6,9 +6,14 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-Windows specific setup
+* https://github.com/StefanSchade/development-tools/wiki/Java-Specific-Resources/_edit#java-development-kit-jdk[JDK]
+** https://github.com/StefanSchade/development-tools/wiki/Java-Specific-Resources/_edit#oracle[Oracle]
+* https://github.com/StefanSchade/development-tools/wiki/Java-Specific-Resources/_edit#libraries[Libraries]
+** https://github.com/StefanSchade/development-tools/wiki/Java-Specific-Resources/_edit#javafx[JavaFX]
 
-= Java Development Kit (JDK) from Oracle
+= Java Development Kit (JDK)
+
+== Oracle
 
 * Search for "Oracle JDK download" and select the official download-site
 // image:https://github.com/StefanSchade/development-tools/blob/master/images/jdk01.JPG[]
