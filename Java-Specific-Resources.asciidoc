@@ -6,10 +6,10 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-* #java-development-kit-jdk[JDK]
-** #oracle[Oracle]
-* #libraries[Libraries]
-** #javafx[JavaFX]
+* link:#java-development-kit-jdk[JDK]
+** link:#oracle[Oracle]
+* link:#libraries[Libraries]
+** link:#javafx[JavaFX]
 
 = Java Development Kit (JDK)
 
