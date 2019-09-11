@@ -9,7 +9,7 @@ endif::[]
 
 * link:#intellij-idea-jetbrains[IntelliJ]
 ** link:#plugin-installation[Plugins]
-* link:#eclipse[Eclipse]
+
 
 = IntelliJ IDEA (Jetbrains)
 
