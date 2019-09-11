@@ -1,0 +1,29 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+
+* link:#intellij-idea-jetbrains[IntelliJ]
+** link:#plugin-installation[Plugins]
+* link:#eclipse[Eclipse]
+
+= IntelliJ IDEA (Jetbrains)
+
+* Search for the official downlaod site `IntelliJ download`and select the official link (`jetbrains.com`)
+* Select the Community Version and download the Windows Executable
+
+TIP: For professional use, consider signing up with the ultimate version
+
+* Execute the Installer and follow the setup
+** Create file associations for .java (and eventually other JVM languages)
+** Consider allowing the context menue to be updated
+
+== Plugin installation
+
+=== Asciidoc
+
+=== PlantUML
