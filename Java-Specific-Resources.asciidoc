@@ -21,3 +21,9 @@ TIP: You probably want to install the currently supported long term supported JD
 // image:https://github.com/StefanSchade/development-tools/blob/master/images/jdk03.JPG[]
 
 IMPORTANT: Oracle requires you to register and login before downloading the JDK and they ask you to accept a licence. Educational use is free, for comercial use without a licence, you might want to expore alternative JDKs.
+
+
+= Libraries
+
+== JavaFX
+
