@@ -13,6 +13,8 @@ endif::[]
 
 = IntelliJ IDEA (Jetbrains)
 
+== Installation
+
 * Search for the official downlaod site `IntelliJ download`and select the official link (`jetbrains.com`)
 * Select the Community Version and download the Windows Executable
 
@@ -22,8 +24,38 @@ TIP: For professional use, consider signing up with the ultimate version
 ** Create file associations for .java (and eventually other JVM languages)
 ** Consider allowing the context menue to be updated
 
-== Plugin installation
+=== Plugin installation
 
-=== Asciidoc
+==== Asciidoc
 
-=== PlantUML
+==== PlantUML
+
+== Configuration
+
+==== Global Configuration
+
+===== add global libraries
+
+
+==== Configuring the project
+
+===== Setup of a JavaFX Project in Java 8
+
+===== Setup of a JavaFX Project in Java 11
+
+
+=== Use
+
+==== .gitignore
+
+[source,]
+----
+.idea/
+out/
+.iml
+*.zip
+----
+
+
+abc
+
