@@ -10,18 +10,14 @@ Windows specific setup
 
 = Java Development Kit (JDK) from Oracle
 
-Search for "Oracle JDK download" and select the official download-site
-
+* Search for "Oracle JDK download" and select the official download-site
 // image:https://github.com/StefanSchade/development-tools/blob/master/images/jdk01.JPG[]
-
-Select the relevant version of the JDK
-
+* Select the relevant version of the JDK
 // image:https://github.com/StefanSchade/development-tools/blob/master/images/jdk02.JPG[]
 
 TIP: You probably want to install the currently supported long term supported JDKs (at the time of writing 8 and 11).
 
-Select the download for your OS and follow the instructions
-
+* Select the download for your OS and follow the instructions
 // image:https://github.com/StefanSchade/development-tools/blob/master/images/jdk03.JPG[]
 
 IMPORTANT: Oracle requires you to register and login before downloading the JDK and they ask you to accept a licence. Educational use is free, for comercial use without a licence, you might want to expore alternative JDKs.
