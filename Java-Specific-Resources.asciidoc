@@ -8,6 +8,7 @@ endif::[]
 
 * link:#java-development-kit-jdk[JDK]
 ** link:#oracle[Oracle]
+** link:#open-jdk[Open JDK]
 * link:#libraries[Libraries]
 ** link:#javafx[JavaFX]
 
