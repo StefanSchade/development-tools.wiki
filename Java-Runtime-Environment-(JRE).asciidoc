@@ -8,7 +8,7 @@ The where comand shows the path that was used for the comand.
 = Adjusting path variable. 
 
 after https://github.com/StefanSchade/development-tools/wiki/Java-Development-Kit-(JDK)[installing the JDK] the comand still shows an old version. To adjust this, I correct the javapath which is a soft link 
-
 .Windows Javapath is a soft link, I set it to the latest JDK version.
 image::https://github.com/StefanSchade/development-tools/blob/master/images/javapath.JPG[Javapath]
 
+Should there be problems later on, I will have to look for a fresh download with installer
