@@ -1,6 +1,4 @@
-= Java Runtime Environment
-
-== checking the version
+= checking the version
 
 .On windows `cmd` and `java -version` checks the version.
 image::https://github.com/StefanSchade/development-tools/blob/master/images/javaversion.JPG[Version check]
