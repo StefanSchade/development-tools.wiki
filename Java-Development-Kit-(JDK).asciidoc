@@ -45,8 +45,3 @@ Set the following system environment Variables
 note that there is a difference between system and user variables.
 
 check installation by typing `cmd` and `javac --version`
-
-= Libraries
-
-== JavaFX
-
