@@ -37,11 +37,14 @@ http://openjdk.java.net/
 
 see https://www.java.com/de/download/help/path.xml[here]
 
-set path 
+Set the following system environment Variables
 
-unterschied systemvariable user variabel
+* path (include binary path of your java installation)
+* java_home (set main path of your java installation)
 
-set java_home
+note that there is a difference between system and user variables.
+
+check installation by typing `cmd` and `javac --version`
 
 = Libraries
 
