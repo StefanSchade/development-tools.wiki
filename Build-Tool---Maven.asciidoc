@@ -13,11 +13,11 @@ There are other ways, but the easiest way to install Maven is to download a bina
 
 https://maven.apache.org/guides/getting-started/windows-prerequisites.html[info on this from Apache]
 
-To install Maven on Windows 10, ensure JAVA_HOME is set with `cmd` and `echo %JAVA_HOME%`
-
 image::https://github.com/StefanSchade/development-tools/blob/master/images/check_win_env_variable.JPG[]
 
-Download the binary zip archive from a mirror and extract.
+* ensure JAVA_HOME is set with `cmd` and `echo %JAVA_HOME%`
+
+* https://maven.apache.org/download.cgi[Download] the binary zip archive from a mirror and extract.
 
 Add the bin directory of the extracted Maven directory to the PATH environment variable. (for the doing compare to the https://github.com/StefanSchade/development-tools/wiki/Java-Development-Kit-(JDK)#jdk-environment-variables[JDK post installation procedure])
 
