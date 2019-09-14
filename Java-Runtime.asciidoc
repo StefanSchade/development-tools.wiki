@@ -1,4 +1,4 @@
-=Java Runtime Environment
+= Java Runtime Environment
 
 == checking the version
 
