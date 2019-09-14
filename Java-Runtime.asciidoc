@@ -3,6 +3,6 @@
 == checking the version
 
 .On windows `cmd` and `java -version` checks the version.
-image::sunset.jpg[Checking Java-RTE-Version on Windows]
+image::https://github.com/StefanSchade/development-tools/tree/master/images/javaversion.jpg[Checking Java-RTE-Version on Windows]
 
 
