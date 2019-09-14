@@ -7,7 +7,7 @@ The simplest way to install Maven is to download a ready-made binary distributio
 
 == Requirements
 
-* JDK, version 1.7 or higher installed
+* JDK, version 1.7 or higher installed (check installation by typing `cmd` and `javac --version`)
 
 Java JDK must be installed on system.
 
