@@ -37,6 +37,12 @@ http://openjdk.java.net/
 
 see https://www.java.com/de/download/help/path.xml[here]
 
+set path 
+
+unterschied systemvariable user variabel
+
+set java_home
+
 = Libraries
 
 == JavaFX
