@@ -1,0 +1,8 @@
+=Java Runtime Environment
+
+== checking the version
+
+.On windows `cmd` and `java -version` checks the version.
+image::sunset.jpg[Checking Java-RTE-Version on Windows]
+
+
