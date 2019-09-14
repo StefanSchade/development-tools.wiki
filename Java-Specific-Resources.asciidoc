@@ -33,6 +33,10 @@ IMPORTANT: Oracle requires you to register and login before downloading the JDK 
 
 http://openjdk.java.net/
 
+= JDK environment variables
+
+see https://www.java.com/de/download/help/path.xml[here]
+
 = Libraries
 
 == JavaFX
