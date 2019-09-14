@@ -30,6 +30,26 @@ TIP: For professional use, consider signing up with the ultimate version
 
 ==== PlantUML
 
+Install GraphVis
+Windows 10 und Windows 8
+Suchen Sie in der Suche, und wählen Sie dann: System (Systemsteuerung)
+Klicken Sie auf den Link Erweiterte Systemeinstellungen.
+Klicken Sie auf Umgebungsvariablen. Suchen Sie im Abschnitt Systemvariablen
+
+GRAPHVIZ_DOT 
+
+nach 
+
+C:\Program Files (x86)\Graphviz2.38\bin\dot.exe
+
+
+und 
+
+Path ergänzen
+
+C:\Program Files (x86)\Graphviz2.38\bin\
+
+
 == Configuration
 
 ==== Global Configuration
