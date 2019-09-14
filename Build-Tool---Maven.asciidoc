@@ -1,43 +1,25 @@
 = Maven Installation
 
-The simplest way to install Maven is to download a ready-made binary distribution archive and follow the installation instructions.  (Java 11 or higher recommended for this course)
-
+There are other ways, but the easiest way to install Maven is to download a binary distribution and follow the installation instructions.
 
 == Requirements
 
+* Java JDK must be installed
 * Maven 3.3+ release requires JDK 1.7 or above to execute
   * check JDK version by typing `cmd` and `javac --version`(update instructions https://github.com/StefanSchade/development-tools/wiki/Java-Development-Kit-(JDK)[here])
   * check JRE version by typing `cmd` and `java -version`(update instructions https://github.com/StefanSchade/development-tools/wiki/Java-Runtime-Env-(JRE)[here])
 
+== Installing Maven on Windows 10
 
+To install Maven on Windows 10, ensure JAVA_HOME is set with `cmd` and `echo %JAVA_HOME%`
 
-Java JDK must be installed on system.
+image::https://github.com/StefanSchade/development-tools/blob/master/images/check_win_env_variable.JPG[]
 
-Java 1.7 is needed for Maven; Java 11 recommended for this course.
+Download the binary zip archive from a mirror and extract.
 
-To verify the Java JDK is properly installed, from your command line run the following command:
+Add the bin directory of the extracted Maven directory to the PATH environment variable. (for the doing compare to the https://github.com/StefanSchade/development-tools/wiki/Java-Development-Kit-(JDK)#jdk-environment-variables[JDK post installation procedure])
 
-jt$ javac --version
-You should see:
-
-javac 11
-This command verifies the Java complier (javac) is installed. If javac is not found, check your Java JDK installation.
-
-Maven will not function without a properly installed.
-
-
-
-Installing Maven on Windows 10
-To install Maven on Windows 10, ensure JAVA_HOME is set.
-
-echo %JAVA_HOME%
-Verify the above command returns a proper value. If nothing is returned, verify the Java JDK is installed on your system. JDK 1.7 is needed for the Maven. JDK 11 is recommended for the course
-
-Download the binary zip archive from a downloaded mirror.
-
-Extract the archive to a suitable location.
-
-Add the bin directory of the extracted Maven directory to the PATH environment variable. The steps to do so on Windows 10 is:
+The steps to do so on Windows 10 is:
 
 Right-click This PC and select Properties.
 
