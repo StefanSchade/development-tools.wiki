@@ -50,6 +50,12 @@ Path ergänzen
 C:\Program Files (x86)\Graphviz2.38\bin\
 
 
+=== Spring Support
+
+Spring Support is limited to the Ultimate edition. If you use the Community edition, you can still use it for Spring Boot applications, but many features will not work and you will have to deploy/run your code using Maven or Gradle.
+
+You can run them using the Application run/debug configuration or via Maven/Gradle (like you would do in the command line, outside of any IDE).
+
 == Configuration
 
 ==== Global Configuration
@@ -62,6 +68,8 @@ C:\Program Files (x86)\Graphviz2.38\bin\
 ===== Setup of a JavaFX Project in Java 8
 
 ===== Setup of a JavaFX Project in Java 11
+
+
 
 
 === Use
@@ -77,5 +85,4 @@ out/
 ----
 
 
-abc
 
