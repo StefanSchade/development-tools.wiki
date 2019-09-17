@@ -1,6 +1,6 @@
 = Major Version Change in 2019
 
-= Spring Tool Suite 3
+== Spring Tool Suite 3
 
 * https://spring.io/tools3/sts[Website]
 
@@ -13,3 +13,20 @@ Spring Tools 4 is the next generation of Spring tooling for your favorite coding
 * https://github.com/spring-projects/sts4/wiki[Project Wiki on GitHub]
 * https://spring.io/tools3/sts[Website]
 * https://spring.io/blog/2018/09/25/spring-tools-4-ga-released[Blog Post for the new release]
+
+= Setup of Spring Tools 4
+
+== Prerequisites
+
+* Recent Release of Eclipse installed
+* JDK installed
+
+== Installation Process
+
+* Search download site with keywords: `spring tool suite download`
+* Pick your OS and IDE (e.g. Windows & Eclipse)
+* Download the appropriate zip (e.g. `spring-tool-suite-4-4.3.2.RELEASE-e4.12.0-win32.win32.x86_64.zip`)
+* 
+
+
+
