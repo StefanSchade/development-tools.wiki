@@ -4,7 +4,7 @@
 
 * https://spring.io/tools3/sts[Website]
 
-STS 3 will be discontinued in 2019 and replaced by Spring Tools 4
+STS 3 will be discontinued in 2019 and replaced by Spring Tools 4. 
 
 == Spring Tools 4
 
