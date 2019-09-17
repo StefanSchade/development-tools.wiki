@@ -18,15 +18,16 @@ Spring Tools 4 is the next generation of Spring tooling for your favorite coding
 
 == Prerequisites
 
-* Recent Release of Eclipse installed
 * JDK installed
+
+Eclipse is **no** prerequisite, the download contains the full IDE
 
 == Installation Process
 
 * Search download site with keywords: `spring tool suite download`
 * Pick your OS and IDE (e.g. Windows & Eclipse)
 * Download the appropriate zip (e.g. `spring-tool-suite-4-4.3.2.RELEASE-e4.12.0-win32.win32.x86_64.zip`)
-* 
+
 
 
 
