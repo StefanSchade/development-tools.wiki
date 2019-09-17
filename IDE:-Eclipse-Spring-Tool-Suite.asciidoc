@@ -2,10 +2,14 @@
 
 = Spring Tool Suite 3
 
-Spring Too
+* https://spring.io/tools3/sts[Website]
+
+STS 3 will be discontinued in 2019 and replaced by Spring Tools 4
 
 == Spring Tools 4
 
 Spring Tools 4 is the next generation of Spring tooling for your favorite coding environment. Largely rebuilt from scratch, it provides world-class support for developing Spring-based enterprise applications, whether you prefer Eclipse, Visual Studio Code, or Theia IDE.
 
 * https://github.com/spring-projects/sts4/wiki[Project Wiki on GitHub]
+* https://spring.io/tools3/sts[Website]
+* https://spring.io/blog/2018/09/25/spring-tools-4-ga-released[Blog Post for the new release]
