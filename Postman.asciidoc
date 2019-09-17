@@ -5,3 +5,5 @@ Postman is useful for testing microservices (REST API)
 * Search for 'postman' -> https://www.getpostman.com/
 * Follow link "Download"
 * OS is detected, verify and download Executable
+* Run installer and create account
+* verify email
