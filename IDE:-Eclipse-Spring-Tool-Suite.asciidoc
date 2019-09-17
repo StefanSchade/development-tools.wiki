@@ -1,2 +1,11 @@
-= Spring Tool Suite 
+= Spring Tool Suite Versions
 
+= Spring Tool Suite 3
+
+Spring Too
+
+== Spring Tools 4
+
+Spring Tools 4 is the next generation of Spring tooling for your favorite coding environment. Largely rebuilt from scratch, it provides world-class support for developing Spring-based enterprise applications, whether you prefer Eclipse, Visual Studio Code, or Theia IDE.
+
+* https://github.com/spring-projects/sts4/wiki[Project Wiki on GitHub]
