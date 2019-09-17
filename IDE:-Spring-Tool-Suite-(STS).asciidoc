@@ -33,7 +33,10 @@ Eclipse is **no** prerequisite, the download contains the full IDE
 
 === Windows & VisualStudio Code
 
+* Link will forward you to https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-boot-dev-pack[the STS site on the VisualStudio Marketplace]
 * 
+
+
 
 
 
