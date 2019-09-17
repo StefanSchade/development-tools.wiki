@@ -1,4 +1,4 @@
-= Spring Tool Suite Versions
+= Major Version Change in 2019
 
 = Spring Tool Suite 3
 
