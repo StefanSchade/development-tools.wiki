@@ -1,6 +1,7 @@
 = Installation
 
 * MySQL can be downloaded from http://www.mysql.com/downloads/mysql.
+* MySQL can be downloaded from https://dev.mysql.com/downloads/mysql/
 * Download Zip file für Win 64bit
 * 
 
