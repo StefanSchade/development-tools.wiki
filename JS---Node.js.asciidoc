@@ -1,0 +1,5 @@
+
+
+* download installer for your system on https://nodejs.org/en/download/ and run
+* choose whether to install https://chocolatey.org/[Chocolatey] packetmanager
+* press space bar a few times in shell to confirm installation steps
