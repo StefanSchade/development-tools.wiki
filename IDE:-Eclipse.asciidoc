@@ -14,3 +14,11 @@
 
 == Spring Tool Suite
 
+
+== Eclipse special 
+
+https://www.eclipse.org/downloads/packages/
+
+eclipse org, download, packages
+
+
