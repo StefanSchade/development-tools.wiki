@@ -11,13 +11,18 @@
 
 Payara is based on Glasfish
 
-=== Full AppServer
+=== Payara Server 194 Full
 
-Payara Micro is the microservices-ready version of Payara Server. Compatible with Eclipse MicroProfile.
+full version of the Java Jakarta EE 8 application server
 
-See https://www.payara.fish/software/payara-server/payara-micro/[official website]
+download see https://www.payara.fish/software/payara-server/payara-micro/[official website]
 
-=== Micro
+=== Payara Micro
 
-See https://www.payara.fish/software/payara-server/payara-micro/[official website]
+Microservices-ready version of Payara Server. Compatible with Eclipse MicroProfile.
+
+download https://www.payara.fish/software/payara-server/payara-micro/[official website]
+
+
+
 
