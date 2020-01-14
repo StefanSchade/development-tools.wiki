@@ -1,0 +1,23 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== Payara 
+
+Payara is based on Glasfish
+
+=== Full AppServer
+
+Payara Micro is the microservices-ready version of Payara Server. Compatible with Eclipse MicroProfile.
+
+See https://www.payara.fish/software/payara-server/payara-micro/[official website]
+
+=== Micro
+
+See https://www.payara.fish/software/payara-server/payara-micro/[official website]
+
