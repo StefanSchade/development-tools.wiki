@@ -29,7 +29,7 @@ Download von Oracle erfordert Registrierung
 * [Infos von Apache](https://maven.apache.org/guides/getting-started/windows-prerequisites.html)
 * Geeignete Maven Version liegt auf dem Software-Pool `W:\SoftwarePoolEntwicklung\Java\Maven`
 * Mindestens Maven 3.3 benoetigt
-* Ein JDK 1.7 oder höher muss installiert sein, ggf prüfen mit cmd / javac --version
+* Ein JDK 1.7 oder höher muss installiert sein, ggf prüfen mit cmd / `javac --version`
 * Maven unzippen und an geeigneten Ort verschieben (z.B. `C:\Programme`)
 * Umgebungsvariable PATH um binary path der Installation ergänzen
 * Intstallation prüfen in der Shell mit `mvn -v`
