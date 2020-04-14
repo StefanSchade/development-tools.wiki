@@ -36,7 +36,7 @@ Download von Oracle erfordert Registrierung
 
 ## IntelliJ
 
-Für die Entwicklung von Spring ist IntelliJ Community geeignet, für JEE-Anwendungen wird die kostenpflichtige Ultimate benötigt. Eine Alternative ist die Eclipse-basierte "Spring-Tool-Suite" (STS)
+Für die Entwicklung von Spring ist IntelliJ Community geeignet, für JEE-Anwendungen wird die kostenpflichtige Ultimate benötigt. Eine Alternative ist die Eclipse-basierte "Spring-Tool-Suite" ([STS](https://spring.io/tools#main))
 
 * Google-Suche "IntelliJ Download" 
 * Installation Community-Edition
