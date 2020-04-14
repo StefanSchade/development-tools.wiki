@@ -34,9 +34,13 @@ Download von Oracle erfordert Registrierung
 * Umgebungsvariable PATH um binary path der Installation ergänzen
 * Intstallation prüfen in der Shell mit `mvn -v`
 
-## IntelliJ
+## IDE: IntelliJ
 
-Für die Entwicklung von Spring ist IntelliJ Community geeignet, für JEE-Anwendungen wird die kostenpflichtige Ultimate benötigt. Eine Alternative ist die Eclipse-basierte "Spring-Tool-Suite" ([STS](https://spring.io/tools#main))
+Für die Entwicklung von Spring ist IntelliJ Community geeignet, für JEE-Anwendungen wird die kostenpflichtige Ultimate benötigt.
 
 * Google-Suche "IntelliJ Download" 
 * Installation Community-Edition
+
+## IDE: Spring-Tool-Suite 4
+
+Eine Eclipse-basierte Alternative ist die "Spring-Tool-Suite" ([STS](https://spring.io/tools#main))
