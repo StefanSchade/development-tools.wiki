@@ -34,6 +34,8 @@ Download von Oracle erfordert Registrierung
 * Umgebungsvariable PATH um binary path der Installation ergänzen
 * Intstallation prüfen in der Shell mit `mvn -v`
 
+Maven wird beim Zugriff auf Maven Central (https://mvnrepository.com/) durch den Zscaler blockiert. Hinweise zur Behebung siehe Guru
+
 ## IDE: IntelliJ
 
 Für die Entwicklung von Spring ist IntelliJ Community geeignet, für JEE-Anwendungen wird die kostenpflichtige Ultimate benötigt.
