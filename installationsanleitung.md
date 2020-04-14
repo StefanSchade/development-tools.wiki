@@ -36,5 +36,7 @@ Download von Oracle erfordert Registrierung
 
 ## IntelliJ
 
+Für die Entwicklung von Spring ist IntelliJ Community geeignet, für JEE-Anwendungen wird die kostenpflichtige Ultimate benötigt.
+
 * Google-Suche "IntelliJ Download" 
 * Installation Community-Edition
