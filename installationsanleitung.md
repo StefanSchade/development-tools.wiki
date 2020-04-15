@@ -34,7 +34,7 @@ Download von Oracle erfordert Registrierung
 * Umgebungsvariable PATH um binary path der Installation ergänzen
 * Intstallation prüfen in der Shell mit `mvn -v`
 
-Maven wird beim Zugriff auf Maven Central (https://mvnrepository.com/) durch den Zscaler blockiert. Hinweise zur Behebung siehe Guru
+Maven wurde beim Zugriff auf Maven Central (https://mvnrepository.com/) lange durch den Zscaler blockiert. Hinweise zur Behebung siehe Guru. Es scheint mittlerweile eine generelle Lösung zu geben, einfach mal versuchen, ob auf maven central zugegriffen werden kann.
 
 ## IDE: IntelliJ
 
