@@ -11,7 +11,12 @@ Die folgenden Tools werden empfohlen:
 * JDK
 * Maven
 * IntelliJ Community
+
+Optionale Tools:
+
 * Postman
+* Graphviz / Plant-UML Plugin
+
 
 ## GIT 
 
