@@ -1,3 +1,8 @@
+C:\Program Files (x86)\Graphviz2.38\bin\
+
+plantuml plugin
+
+
 # Setup der Entwicklungsumgebung
 
 Die folgenden Tools werden empfohlen:
