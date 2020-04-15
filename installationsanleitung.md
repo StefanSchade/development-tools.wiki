@@ -42,7 +42,14 @@ Für die Entwicklung von Spring ist IntelliJ Community geeignet, für JEE-Anwend
 
 * Google-Suche "IntelliJ Download" 
 * Installation Community-Edition
-
+* Auswahl-Fragen während der Installation
+  * Options
+     * Add Folder as Project" auswählen, andere Auswahlen nach belieben
+  * Plugins auswählen, empfohlen sind die folgenden Plugins. Später leicht zu ändern
+     * Maven
+     * JUnit 
+  * Farbschema (dunkel / hell) nach Belieben, später leicht änderbar
+  
 ## IDE: Spring-Tool-Suite 4
 
 Eine Eclipse-basierte Alternative für die Spring-Entwicklung ist die "Spring-Tool-Suite" ([STS](https://spring.io/tools#main))
